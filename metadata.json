@@ -1,0 +1,5 @@
+{
+  "name": "Fyntr",
+  "description": "A private, local-first net worth tracker with depreciation support and historical imports.",
+  "requestFramePermissions": []
+}
